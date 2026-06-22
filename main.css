@@ -1,0 +1,319 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+body{
+font-family: Arial, Helvetica, sans-serif;
+background: #9c9b9b;
+background-size: cover;
+}
+header{
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    height: 80px;
+    display:flex;
+    justify-content:space-between;
+    padding:15px;
+    background:#2e334a;
+}
+.logo{
+    margin 20px;
+    width: 5%;
+}
+.nav{
+    background: #171717;
+    padding: 20px 30px;
+    border-radius: 24px;
+}
+.nav li{
+    list-style: none;
+   float: inline-end;
+    margin-left: 25px;
+}
+.nav img{
+     display: inline-block;
+    margin: 25px;
+}
+.nav a{
+    text-decoration: none;
+    color: #eeff00;
+}
+a:hover{
+background-color: #6a7ef0;
+color: #ffffff;
+border-radius: 8px;
+}
+.design{
+    width: 273px;
+    height: 160px;
+    float: left;
+    border-radius: 0px 16px 16px 0px;
+}
+.id{
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    grid-template-rows: 100px 100px 300px 10px;
+}
+.nom{
+    grid-column: 3/4;
+    grid-row: 2/3;
+}
+.address{
+    align-items: center;
+    grid-column: 3/4;
+    grid-row: 3/4;
+    color: #ffffff;
+}
+.photo{
+    align-items: center;
+    grid-column: 1/3;
+    grid-row: 2/4;
+    border-radius: 8px;
+    border-radius: 50%;
+    width: 60%;
+}
+h2{
+    background: #171717;
+    color: #ffffff;
+    justify-items: center;
+}
+
+   .about{
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    grid-template-rows: 30px  300px;
+    justify-content: center;
+    justify-items: center;
+    color: #ffffff;
+    text-align: center;
+    grid-column: 2/3;
+    grid-row: 1/2;
+    border-radius: 8px;
+    box-shadow: 3px 2px 5px rosybrown;
+    row-gap: 20px;
+}
+.about h2{
+    grid-column: 1/4;
+    grid-row: 1/2;
+    text-align: center;
+    justify-content: center;
+}
+.recent{
+     grid-column: 1/4;
+    grid-row: 4/5;
+     width: 150px;
+    height: 60px;
+}
+}
+    .name{
+    background: none;
+    color: #ffffff;
+    text-align: center;
+}
+    img{
+    width: 100%;
+}
+button{
+    background-color: #3952e3;
+    color: #ffffff;
+    font-size: large;
+    border-radius: 20px;
+    width: 110px;
+    height: 50px;
+}
+button:hover{
+    background-color: #6a7ef0;
+}
+.slider-container{
+        grid-column: 1 / 4;
+        grid-row: 5 / 7;
+        box-shadow: 1px 5px 10px;
+    max-width: 1200px;
+    overflow: hidden; /* Cache les images hors champ */
+    border-radius: 10px;
+    box-shadow: 0 4px 5px rgba(0,0,0,0.2);
+    }
+.slider-rail {
+    display: flex;
+    width: 500%;
+    height: 100%;
+    animation: slideRotation 16s infinite ease-in-out;
+}
+
+/* Chaque image occupe 1/4ème du rail (soit 20%) */
+.slider-rail img {
+    width: 20%;
+    height: 100%;
+    object-fit: cover;
+}
+.slider-rail p {
+   font-family: Arial, Helvetica, sans-serif;
+   float: right;
+   position: relative;
+}
+/* Animation par paliers (Pause de 3s, transition de 1s) */
+@keyframes slideRotation {
+    0%, 20%   { transform: translateX(0); }         /* Image 1 */
+    25%, 45%  { transform: translateX(-20%); }      /* Image 2 */
+    50%, 70%  { transform: translateX(-40%); }      /* Image 3 */
+    75%, 95%  { transform: translateX(-60%); }      /* Image 4 */
+    100%      { transform: translateX(-80%); }      /* Retour Image 1 */
+}
+/* Arrêt de l'animation au survol */
+.banner-viewport:hover .slider-rail {
+    animation-play-state: paused;
+}
+/* css formilaire */
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    background-color: #070f3e;
+    border-radius: 18px;
+    box-shadow: 2px 8px 16px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 400px;
+    margin: auto;
+}
+
+input, textarea{
+    margin:10px;
+    padding:10px;
+    border-radius:5px;
+    border:none;
+}
+.send{
+    width: 150px;
+}
+label{
+    color: #ffffff;
+}
+/* début présentation */
+.services-page {
+    padding: 50px 10%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.contact{
+    padding: 50px 10%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.main_title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+    color: #000;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 colonnes égales */
+    gap: 20px;
+    height: 50vh; /* Ajuste la hauteur des blocs */
+}
+
+.service-card {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: transform 0.3s ease;
+    border-radius: 16px;
+    background-color: #ffffff;
+    gap: 20px;
+    box-shadow: 2px 8px 2px;
+}
+
+.service-card:hover {
+    transform: translateY(-10px); /* Petit effet de survol sympa */
+}
+.number {
+    font-size: 4rem;
+    font-weight: 700;
+    align-self: flex-end; /* Aligné à droite */
+    line-height: 1;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 20px;
+}
+.service-card img {
+   border-radius: 8px;
+}
+
+/* Adaptation Mobile */
+@media (max-width: 900px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 colonnes sur tablette */
+        height: auto;
+    }
+    
+    .service-card {
+        height: 250px;
+    }
+
+    .main-title {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .services-grid {
+        grid-template-columns: 1fr; /* 1 colonne sur mobile */
+    }
+}
+/* fin présentation */
+/* footer*/
+footer{
+
+    background: #170e3d;
+    font-size: 16px;
+    color: white;
+    padding: 40px 0;
+
+}
+.footer-container{
+display: flex;
+justify-content: space-around;
+
+}
+.footer-section h3{
+    margin-bottom: 10px;
+}
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+}
+.footer-section ul li{
+    margin: 5px 0;
+
+}
+.footer-section ul li a{
+color: aliceblue;
+text-decoration: none;
+}
+.footer-section ul li a:hover{
+    text-decoration: underline;
+}
+.footer-bottom{
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid gray;
+    padding-top: 10px;
+}
